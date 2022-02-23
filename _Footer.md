@@ -1,1 +1,0 @@
-Project manifesto and Design Process Journal
